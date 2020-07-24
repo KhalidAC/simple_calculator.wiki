@@ -1,3 +1,5 @@
+
+***
 # TestCases
 
 1. Computing the logarithm of 0 (i.e log(0))
@@ -31,3 +33,5 @@ Result: Application crashes *see test number 5
 8. Application can display negative numbers
 Expectation: An operation such as 4-7 should result in (-3)
 Result: 4-7 = (-3) 
+
+***
