@@ -20,7 +20,7 @@ Result: Application is in the starting layout(Basic calculator)
 Expectation: Application should remain in its previous state ready for number input
 Result: application crashes
 
-6.Computing an operation using the decimal
+6. Computing an operation using the decimal
 Expectation: Calculator will compute the app
 Result: 5.3*2 = 10.6
 
